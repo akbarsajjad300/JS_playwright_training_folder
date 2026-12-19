@@ -287,3 +287,6 @@ console.log("-----------------");
 //Ternary Operator
 (age>=18)?console.log("Adult\nValid age"):console.log("Minor");
 // escape character \n for multiple lines 
+
+//TERNARY OPERATORS
+//VERY IMPORTANT FOR PLAYWRIGHT SCRIPT FOR AUTOMATION
